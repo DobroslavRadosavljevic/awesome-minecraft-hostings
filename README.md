@@ -111,6 +111,7 @@ Managed Minecraft server hosting with one-click setup, modpack installers, and g
 | ![PineRiver](https://img.shields.io/badge/PineRiver-228B22?logoColor=white) **PineRiver** | $4/month | Lightning fast servers, multiple locations | [Visit](https://pineriver.net/) |
 | ![PingPerfect](https://img.shields.io/badge/PingPerfect-FF6B00?logoColor=white) **PingPerfect** | €4.99/month | Instant setup, fastest hardware, 4.2 Trustpilot | [Visit](https://pingperfect.com/) |
 | ![Play.hosting](https://img.shields.io/badge/Play.hosting-FF6B35?logoColor=white) **Play.hosting** | Free | Free hosting, simple setup | [Visit](https://play.hosting/) |
+| ![Play Your Way](https://img.shields.io/badge/Play_Your_Way-7C3AED?logoColor=white) **Play Your Way** | $3.75/month | From 1 GB, Sydney and Dallas servers, one-click modpacks, Bedrock crossplay through Geyser on 2 GB and up, backups, 72-hour refund | [Visit](https://playyourwayhosting.com/games/minecraft) |
 | ![PloudOS](https://img.shields.io/badge/PloudOS-FF6B6B?logoColor=white) **PloudOS** | Free | Queue system, limited uptime, 30 slots | [Visit](https://ploudos.com/) |
 | ![PloxHost](https://img.shields.io/badge/PloxHost-5865F2?logoColor=white) **PloxHost** | $1/month | Budget-friendly, NVMe storage | [Visit](https://ploxhost.com/) |
 | ![PowerupStack](https://img.shields.io/badge/PowerupStack-00A8FF?logoColor=white) **PowerupStack** | Free | 100% free, no playtime limit, daily backups | [Visit](https://www.powerupstack.com/) |
