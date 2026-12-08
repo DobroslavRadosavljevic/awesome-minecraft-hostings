@@ -105,6 +105,7 @@ Managed Minecraft server hosting with one-click setup, modpack installers, and g
 | ![Oraxen](https://img.shields.io/badge/Oraxen-00D4AA?logoColor=white) **Oraxen** | $4/month | Performance-focused, value-oriented | [Visit](https://oraxen.com/) |
 | ![OuiHeberg](https://img.shields.io/badge/OuiHeberg-0055FF?logoColor=white) **OuiHeberg** | €1.99/month | 4 GB RAM, Paper/Forge/NeoForge, one-click CurseForge modpacks, DDoS protection, FR/DE/US/CA locations | [Visit](https://www.ouiheberg.com/en/minecraft-hosting) |
 | ![PebbleHost](https://img.shields.io/badge/PebbleHost-7289DA?logoColor=white) **PebbleHost** | $1/month | Budget tier, good for small servers | [Visit](https://pebblehost.com/) |
+| ![PepeHost](https://img.shields.io/badge/PepeHost-C4F582?logoColor=white) **PepeHost** | €0.99/week (4GB RAM) | Free tier, One-click modpacks, NVMe, no subscription, DE/PL locations, Ryzen 9 9950X 5.7 GHz | [Visit (https://pepehost.eu/en/minecraft-server-hosting) |
 | ![Physgun](https://img.shields.io/badge/Physgun-9B59B6?logoColor=white) **Physgun** | $12/month | High-performance Ryzen, performance-focused | [Visit](https://physgun.com/) |
 | ![PiglinHost](https://img.shields.io/badge/PiglinHost-FF1493?logoColor=white) **PiglinHost** | $4/month | One price, no hidden fees, cross-platform | [Visit](https://piglinhost.com/) |
 | ![Pinehosting](https://img.shields.io/badge/Pinehosting-228B22?logoColor=white) **Pinehosting** | $4/month | Lag-free hosting, 4.9 Trustpilot rating, premium | [Visit](https://pinehosting.com/) |
