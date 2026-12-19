@@ -68,6 +68,7 @@ Managed Minecraft server hosting with one-click setup, modpack installers, and g
 | ![FreeMcServer](https://img.shields.io/badge/FreeMcServer-32CD32?logoColor=white) **FreeMcServer** | Free | Daily runtime limit, 20 slots | [Visit](https://freemcserver.net/) |
 | ![Freezehost](https://img.shields.io/badge/Freezehost-00BFFF?logoColor=white) **Freezehost** | Free / Paid | Free and paid options, game hosting | [Visit](https://freezehost.com/) |
 | ![GameServers.com](https://img.shields.io/badge/GameServers.com-FF6B00?logoColor=white) **GameServers.com** | $7.99/month | Established provider, multiple game support | [Visit](https://www.gameservers.com/) |
+| ![games-hosting](https://img.shields.io/badge/games--hosting-FF5A1F?logoColor=white) **games-hosting** | €0.03/hour | Billed per hour the server is on, sleeps when empty at no cost, shared wallet for the group, Paper/Forge/NeoForge/Fabric | [Visit](https://games-hosting.net/en/games/minecraft) |
 | ![GBNodes](https://img.shields.io/badge/GBNodes-FF6B35?logoColor=white) **GBNodes** | $0.90/GB | India-based, cost-effective, multiple game support | [Visit](https://gbnodes.host/) |
 | ![GGServers](https://img.shields.io/badge/GGServers-00C853?logoColor=white) **GGServers** | $3/month | Modpack support, global locations, 24/7 support | [Visit](https://ggservers.com/) |
 | ![Godlike Host](https://img.shields.io/badge/Godlike_Host-FFD700?logoColor=white) **Godlike Host** | $4/month | Admin panels, billing system, multiple locations | [Visit](https://godlike.host/) |
