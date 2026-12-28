@@ -133,6 +133,7 @@ Managed Minecraft server hosting with one-click setup, modpack installers, and g
 | ![Sparked Host](https://img.shields.io/badge/Sparked_Host-FF4500?logoColor=white) **Sparked Host** | $1/month | Ryzen 9 CPUs, NVMe SSDs | [Visit](https://dobroslav.io/sparkedhost) |
 | ![Squidservers](https://img.shields.io/badge/Squidservers-00C7B7?logoColor=white) **Squidservers** | Free | Free hosting, easy setup | [Visit](https://squidservers.com/) |
 | ![TheMinecraftHosting](https://img.shields.io/badge/TheMinecraftHosting-FF6B35?logoColor=white) **TheMinecraftHosting** | $3/month | Minecraft-focused, established provider | [Visit](https://theminecrafthosting.com/) |
+| ![TheXHosting](https://img.shields.io/badge/TheXHosting-FFC72C?logoColor=white) **TheXHosting** | $4/month (4GB) | Java Edition, Los Angeles & Belgium, one-click versions and plugins, DDoS protection, free 24h trial, 72-hour money-back | [Visit](https://thexhosting.com/minecraft-server-hosting/) |
 | ![Tickhosting](https://img.shields.io/badge/Tickhosting-FF6B35?logoColor=white) **Tickhosting** | Free / Paid | Free and paid hosting options | [Visit](https://tickhosting.com/) |
 | ![UltraServers](https://img.shields.io/badge/UltraServers-9B59B6?logoColor=white) **UltraServers** | $1/GB | Ryzen 7950X3D/9950X, DDR5, $1/GB pricing | [Visit](https://ultraservers.com/) |
 | ![Vex Hosting](https://img.shields.io/badge/Vex_Hosting-FF1493?logoColor=white) **Vex Hosting** | $3.99/month | Cross-platform, popular 4GB plan | [Visit](https://vexhosting.com/) |
