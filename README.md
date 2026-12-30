@@ -36,6 +36,7 @@ Managed Minecraft server hosting with one-click setup, modpack installers, and g
 
 | Provider | Starting Price | Features | Link |
 | -------- | ------------- | -------- | ---- |
+| ![ACLClouds](https://img.shields.io/badge/ACLClouds-2563EB?logoColor=white) **ACLClouds** | €4.99/month | 8 GB RAM & 3 vCPU entry plan, Java or Bedrock, mods and modpacks, daily backups, France only | [Visit](https://aclclouds.com/en/games/minecraft) |
 | ![Apex Hosting](https://img.shields.io/badge/Apex_Hosting-E63946?logoColor=white) **Apex Hosting** | $5.99/month | 24/7 support, instant setup, modpack support, Bedrock | [Visit](https://dobroslav.io/apexhosting) |
 | ![Aternos](https://img.shields.io/badge/Aternos-4CAF50?logoColor=white) **Aternos** | Free | Free hosting, ad-supported, queue system, Bedrock | [Visit](https://aternos.org/) |
 | ![AlienHost](https://img.shields.io/badge/AlienHost-00FF00?logoColor=white) **AlienHost** | $2.99/month | Budget-friendly, modpack support, DDoS protection | [Visit](https://alienhost.net/) |
