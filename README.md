@@ -67,6 +67,7 @@ Managed Minecraft server hosting with one-click setup, modpack installers, and g
 | ![FlexyNode](https://img.shields.io/badge/FlexyNode-00D4AA?logoColor=white) **FlexyNode** | €2.49/month | Ryzen 9 5950X, NVMe Gen4, network-ready, one-click modpacks | [Visit](https://www.flexynode.com/) |
 | ![FreeMcServer](https://img.shields.io/badge/FreeMcServer-32CD32?logoColor=white) **FreeMcServer** | Free | Daily runtime limit, 20 slots | [Visit](https://freemcserver.net/) |
 | ![Freezehost](https://img.shields.io/badge/Freezehost-00BFFF?logoColor=white) **Freezehost** | Free / Paid | Free and paid options, game hosting | [Visit](https://freezehost.com/) |
+| ![GameServerKings](https://img.shields.io/badge/GameServerKings-8B5CF6?logoColor=white) **GameServerKings** | $4.80/month | Instant setup, modpack support, GSK Game Panel, DDoS protection | [Visit](https://www.gameserverkings.com/games/minecraft/) |
 | ![GameServers.com](https://img.shields.io/badge/GameServers.com-FF6B00?logoColor=white) **GameServers.com** | $7.99/month | Established provider, multiple game support | [Visit](https://www.gameservers.com/) |
 | ![GBNodes](https://img.shields.io/badge/GBNodes-FF6B35?logoColor=white) **GBNodes** | $0.90/GB | India-based, cost-effective, multiple game support | [Visit](https://gbnodes.host/) |
 | ![GGServers](https://img.shields.io/badge/GGServers-00C853?logoColor=white) **GGServers** | $3/month | Modpack support, global locations, 24/7 support | [Visit](https://ggservers.com/) |
